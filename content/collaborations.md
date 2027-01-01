@@ -2,7 +2,7 @@
 title: Collaborations
 ---
 
-The SAMADHI Hub works with researchers in Sweden and internationally.
+The SAMADHI Hub works with researchers and meditation teachers in Sweden and internationally.
 
 ## International
 
@@ -13,6 +13,14 @@ The SAMADHI Hub works with researchers in Sweden and internationally.
 Led by Dr. Matthew D. Sacchet, who pioneered the science of advanced meditation. The program is a world leader in research and education in the field.
 
 [Program website](https://meditation.mgh.harvard.edu)
+
+### Henrik Norberg
+
+**Dharma Treasure, Arizona**
+
+Executive Director and resident yogi at Dharma Treasure, a meditation retreat center. Norberg is a certified instructor in The Mind Illuminated, and his practice background also includes the Japanese Tendai and Thai Forest traditions. He has a special interest in samadhi practices, likes to meditate in caves and is part of Araññagato, a wandering hermitage.
+
+[Personal website](https://henriknorberg.com) · [Araññagato](https://arannagato.com)
 
 ## Sweden
 
