@@ -1,57 +1,23 @@
 ---
 title: Thesis projects
-draft: true
-menus:
-  main:
-    name: Thesis projects
-    weight: 40
 ---
 
-Are you looking for a topic for your master's thesis? Here are projects you can do with the SAMADHI Hub, grouped by our three research areas. You can also suggest a topic of your own.
+Are you looking for a topic for your master's thesis? You can do your project with the SAMADHI Hub, within one of our three research areas:
 
-## Development
+- **Development:** how deep practice develops
+- **Experience:** how it is experienced
+- **Mental health:** what it means for mental health
 
-How deep practice develops.
+## Topics
 
-### [Topic title]
-
-[Two or three sentences: what is the question, and why does it matter?]
-
-- **Method:** [for example interviews, a questionnaire or existing data]
-- **Suits:** [for example psychology or computer science students]
-
-## Experience
-
-How deep practice is experienced.
-
-### [Topic title]
-
-[Two or three sentences: what is the question, and why does it matter?]
-
-- **Method:** [for example interviews, a questionnaire or existing data]
-- **Suits:** [for example psychology or computer science students]
-
-## Mental health
-
-What deep practice means for mental health.
-
-### [Topic title]
-
-[Two or three sentences: what is the question, and why does it matter?]
-
-- **Method:** [for example interviews, a questionnaire or existing data]
-- **Suits:** [for example psychology or computer science students]
-
-## Your own idea
-
-You are welcome to suggest your own topic within these three areas. A few sentences are enough to start with.
+Topics will be added here soon. You are also welcome to suggest your own within these areas. A few sentences are enough to start with.
 
 ## How to apply
 
-Send an email to [email address] with:
+Write to [Professor Robert Johansson](https://www.su.se/english/profiles/r/rojo4696) (the email address is on the profile page) and include:
 
-- the topic you are interested in, or your own idea
+- your own idea, or the area you are interested in
 - your program, and when you want to start
-- a few lines about your background and why the topic interests you
+- a few lines about your background and why this interests you
 
 *Last updated: January 2027*

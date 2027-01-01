@@ -20,6 +20,9 @@ menu:
     - name: Collaborations
       pageRef: /collaborations
       weight: 30
+    - name: Thesis projects
+      pageRef: /thesis-projects
+      weight: 40
     - name: Light/dark
       weight: 90
       params:

@@ -27,8 +27,7 @@ hugo server -D --bind $(tailscale ip -4) --baseURL http://$(tailscale ip -4)
 
 - **hugo.yaml**: site settings and menu
 - **content/_index.md**: front page. Mixes text with Hextra shortcodes and HTML for the heading and the three research cards
-- **content/research.md**, **content/people.md**, **content/collaborations.md**: plain Markdown pages
-- **content/thesis-projects.md**: plain Markdown page. Its menu entry is in the page itself, not in `hugo.yaml`, so that page and menu link stay hidden together while it has `draft: true`
+- **content/research.md**, **content/people.md**, **content/collaborations.md**, **content/thesis-projects.md**: plain Markdown pages
 - **assets/css/custom.css**: own styling on top of the theme
 - **i18n/en.yaml**: footer copyright text
 - **static/images/**: the logo as SVG. `logo.svg` is the full round logo (front page; CSS inverts it in dark mode). `logo-mark.svg` and `logo-mark-dark.svg` are the seated figure alone (menu bar, set in `hugo.yaml`)
