@@ -28,7 +28,12 @@ params:
     meditation practice as it unfolds to its full depth.
   navbar:
     displayTitle: true
-    displayLogo: false
+    displayLogo: true
+    logo:
+      path: images/logo-mark.svg
+      dark: images/logo-mark-dark.svg
+      width: 32
+      height: 30
   theme:
     default: system
     displayToggle: false # the button is in the menu instead

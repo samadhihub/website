@@ -3,6 +3,10 @@ title: SAMADHI Hub
 layout: hextra-home
 ---
 
+<div class="home-hero">
+<img class="home-logo" src="/images/logo.svg" alt="SAMADHI Stockholm logo: a seated figure in meditation" width="300" height="300">
+<div>
+
 <div class="hx:mt-6 hx:mb-6">
 {{< hextra/hero-headline >}}SAMADHI Hub{{< /hextra/hero-headline >}}
 </div>
@@ -17,6 +21,9 @@ The SAMADHI Hub is a research group at Stockholm University, led by [Professor R
 
 The hub is also a network of networks, bringing together clinicians, neuroscientists, scholars of contemplative traditions and experienced practitioners.
 
+</div>
+
+</div>
 </div>
 
 {{< hextra/feature-grid >}}

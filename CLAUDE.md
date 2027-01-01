@@ -30,7 +30,8 @@ hugo server -D --bind $(tailscale ip -4) --baseURL http://$(tailscale ip -4)
 - **content/research.md**, **content/people.md**: plain Markdown pages
 - **assets/css/custom.css**: own styling on top of the theme
 - **i18n/en.yaml**: footer copyright text
-- **static/**: icons. The circle icon is a placeholder until there is a logo; these files also replace Hextra's own icons, so do not delete them
+- **static/images/**: the logo as SVG. `logo.svg` is the full round logo (front page; CSS inverts it in dark mode). `logo-mark.svg` and `logo-mark-dark.svg` are the seated figure alone (menu bar, set in `hugo.yaml`)
+- **static/**: browser tab and home screen icons, made from the seated figure. They also replace Hextra's own icons, so do not delete them
 - **netlify.toml**: build settings
 - **themes/hextra/**: Git submodule locked to v0.13.1. Do not edit it directly, and update it only on purpose, since Hextra changes between versions
 
