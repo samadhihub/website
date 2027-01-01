@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Website of the SAMADHI Hub, a research group at Stockholm University led by Professor Robert Johansson. Built with [Hugo](https://gohugo.io/) and the [Hextra](https://github.com/imfing/hextra) theme.
 
-- Live site: https://samadhihub.netlify.app (planned domain: samadhihub.se)
+- Live site: https://samadhihub.org (domain and DNS at Loopia, site on Netlify). https://samadhihub.netlify.app redirects there
 - **This repository is public.** Do not commit unpublished research, drafts or personal details.
 - Open tasks are in `TODO.local.md`, which exists only on Robert's Mac and is not in Git. Read it at the start of a session if it is there, and keep it up to date.
 

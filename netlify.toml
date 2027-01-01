@@ -10,3 +10,10 @@
 
 [context.deploy-preview]
   command = "hugo --gc --minify --baseURL \"$DEPLOY_PRIME_URL\""
+
+# Send visitors from the old netlify.app address to the main domain.
+[[redirects]]
+  from = "https://samadhihub.netlify.app/*"
+  to = "https://samadhihub.org/:splat"
+  status = 301
+  force = true
