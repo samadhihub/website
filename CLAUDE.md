@@ -31,6 +31,7 @@ hugo server -D --bind $(tailscale ip -4) --baseURL http://$(tailscale ip -4)
 - **assets/css/custom.css**: own styling on top of the theme
 - **i18n/en.yaml**: footer copyright text
 - **static/images/**: the logo as SVG. `logo.svg` is the full round logo (front page; CSS inverts it in dark mode). `logo-mark.svg` and `logo-mark-dark.svg` are the seated figure alone (menu bar, set in `hugo.yaml`)
+- **SAMADHI logo with water.svg**: the original logo, for print, slides and new versions. Not used by the site; the files in `static/images/` were traced from a PNG of it
 - **static/**: browser tab and home screen icons, made from the seated figure. They also replace Hextra's own icons, so do not delete them
 - **netlify.toml**: build settings
 - **themes/hextra/**: Git submodule locked to v0.13.1. Do not edit it directly, and update it only on purpose, since Hextra changes between versions
