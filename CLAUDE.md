@@ -29,7 +29,7 @@ hugo server -D --bind $(tailscale ip -4) --baseURL http://$(tailscale ip -4)
 - **content/_index.md**: front page. Mixes text with Hextra shortcodes and HTML for the heading and the three research cards
 - **content/research.md**, **content/people.md**, **content/collaborations.md**, **content/thesis-projects.md**: plain Markdown pages
 - **assets/css/custom.css**: own styling on top of the theme
-- **i18n/en.yaml**: footer copyright text
+- **i18n/en.yaml**: footer text, with copyright and contact address
 - **static/images/**: the logo as SVG. `logo.svg` is the full round logo (front page; CSS inverts it in dark mode). `logo-mark.svg` and `logo-mark-dark.svg` are the seated figure alone (menu bar, set in `hugo.yaml`)
 - **SAMADHI logo with water.svg**: the original logo, for print, slides and new versions. **SAMADHI logo with water inverted.svg** is the same with black and white swapped, for dark backgrounds. Neither is used by the site; the files in `static/images/` were traced from a PNG of it
 - **static/**: browser tab and home screen icons, made from the seated figure. They also replace Hextra's own icons, so do not delete them

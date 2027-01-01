@@ -14,7 +14,7 @@ Topics will be added here soon. You are also welcome to suggest your own within 
 
 ## How to apply
 
-Write to [Professor Robert Johansson](https://www.su.se/english/profiles/r/rojo4696) (the email address is on the profile page) and include:
+Write to [Professor Robert Johansson](https://www.su.se/english/profiles/r/rojo4696) at [hello@samadhihub.org](mailto:hello@samadhihub.org) and include:
 
 - your own idea, or the area you are interested in
 - your program, and when you want to start
