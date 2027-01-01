@@ -19,7 +19,7 @@ layout: hextra-home
 
 The SAMADHI Hub is a research group at Stockholm University, led by [Professor Robert Johansson](/people/). We study what happens when meditation practice unfolds to its full depth: how it develops, how it is experienced and what it means for mental health.
 
-The hub is also a network of networks, bringing together clinicians, neuroscientists, scholars of contemplative traditions and experienced practitioners.
+The hub is also a [network of networks](/collaborations/), bringing together clinicians, neuroscientists, scholars of contemplative traditions and experienced practitioners.
 
 </div>
 

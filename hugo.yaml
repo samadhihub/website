@@ -17,6 +17,9 @@ menu:
     - name: People
       pageRef: /people
       weight: 20
+    - name: Collaborations
+      pageRef: /collaborations
+      weight: 30
     - name: Light/dark
       weight: 90
       params:
