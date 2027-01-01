@@ -1,0 +1,12 @@
+[build]
+  # $URL is the site's main address on Netlify, so links work both on the
+  # netlify.app address and on the custom domain once it is connected.
+  command = "hugo --gc --minify --baseURL \"$URL\""
+  publish = "public"
+
+# Netlify's build image does not include Hugo unless a version is set here.
+[build.environment]
+  HUGO_VERSION = "0.167.0"
+
+[context.deploy-preview]
+  command = "hugo --gc --minify --baseURL \"$DEPLOY_PRIME_URL\""

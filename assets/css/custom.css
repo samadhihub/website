@@ -1,0 +1,13 @@
+/* Introduction text on the front page */
+.home-intro {
+  max-width: 46rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+.home-intro p + p {
+  margin-top: 1.5rem;
+}
+.home-intro a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

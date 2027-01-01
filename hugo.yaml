@@ -1,0 +1,39 @@
+baseURL: https://samadhihub.se/
+title: SAMADHI Hub
+theme: hextra
+enableRobotsTXT: true
+disableKinds: [taxonomy, term]
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true # the front page uses some HTML for its layout
+
+menu:
+  main:
+    - name: Research
+      pageRef: /research
+      weight: 10
+    - name: People
+      pageRef: /people
+      weight: 20
+    - name: Light/dark
+      weight: 90
+      params:
+        type: theme-toggle
+
+params:
+  description: >-
+    The SAMADHI Hub is a research group at Stockholm University studying
+    meditation practice as it unfolds to its full depth.
+  navbar:
+    displayTitle: true
+    displayLogo: false
+  theme:
+    default: system
+    displayToggle: false # the button is in the menu instead
+  footer:
+    displayCopyright: true
+    displayPoweredBy: false
+  search:
+    enable: false # turn on when there are more pages
