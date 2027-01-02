@@ -24,9 +24,9 @@ Executive Director and resident yogi at Dharma Treasure, a meditation retreat ce
 
 ### Li-Anne Tang
 
-**Freeing Our Mind**
+**Freeing Our Mind, Perth, Australia**
 
-Meditation teacher and author of *Get Off Your Cushion: Weaving Meditation into the Fabric of Life*. Tang holds a PhD in neuropsychiatry and has a background in psychology, cognitive science and psychoanalytic psychotherapy, along with intensive training in Buddhist meditation. Tang also runs a two-year training program for meditation teachers.
+Meditation teacher and author of *Get Off Your Cushion: Weaving Meditation into the Fabric of Life*. Tang holds a PhD in neuropsychiatry and has a background in psychology, cognitive science and psychoanalytic psychotherapy, along with intensive training in Buddhist meditation. She also runs a two-year training program for meditation teachers.
 
 [Freeing Our Mind](https://freeingourmind.com)
 
