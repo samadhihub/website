@@ -22,6 +22,14 @@ Executive Director and resident yogi at Dharma Treasure, a meditation retreat ce
 
 [Personal website](https://henriknorberg.com) · [Araññagato](https://arannagato.com)
 
+### Li-Anne Tang
+
+**Freeing Our Mind**
+
+Meditation teacher and author of *Get Off Your Cushion: Weaving Meditation into the Fabric of Life*. Tang holds a PhD in neuropsychiatry and has a background in psychology, cognitive science and psychoanalytic psychotherapy, along with intensive training in Buddhist meditation. Tang also runs a two-year training program for meditation teachers.
+
+[Freeing Our Mind](https://freeingourmind.com)
+
 ## Sweden
 
 ### Pawel Herman
